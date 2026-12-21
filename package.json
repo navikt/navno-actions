@@ -20,12 +20,12 @@
 		"@actions/io": "^3.0.2"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.1",
-		"lefthook": "^2.1.14",
-		"oxfmt": "^0.68.0",
-		"oxlint": "^1.83.0",
-		"tsdown": "^0.23.0",
-		"typescript": "^7.0.2"
+		"@types/node": "^26.6.12",
+		"lefthook": "^2.3.3",
+		"oxfmt": "^0.83.0",
+		"oxlint": "^1.98.0",
+		"tsdown": "^0.23.10",
+		"typescript": "^7.1.2"
 	},
 	"engines": {
 		"node": ">=24"
